@@ -20,12 +20,12 @@
     "bullmq": "^5.34.6",
     "dotenv": "^16.4.7",
     "ioredis": "^5.4.2",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "zod": "^3.24.1"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
-    "typescript": "^5.7.2",
-    "vitest": "^3.0.5"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
